@@ -1,3 +1,4 @@
+
 export type MediaCategory =
   | 'Television and Video Interviews'
   | 'Research and Scholarship Coverage'
@@ -21,6 +22,18 @@ export type MediaRecord = {
 };
 
 export const mediaRecords: MediaRecord[] = [
+    {
+    title: 'Black Friday Special: Mercer professor shares online shopping safety tips',
+    date: 'November 27, 2026',
+    year: 2026,
+    outlet: '41NBC',
+    category: 'Television and Video Interviews',
+    description: '41NBC interviewed Dr. Yerby about online shopping safety, fraudulent delivery messages, and safer payment practices.',
+    url: 'https://www.41nbc.com/black-friday-special-mercer-professor-shares-online-shopping-safety-tips/',
+    mediaType: 'Video interview',
+    sortDate: '2026-11-27',
+  },
+
   {
     title: 'Mercer University cybersecurity expert explains what can lead to system outages',
     date: 'November 17, 2026',
