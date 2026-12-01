@@ -14,6 +14,8 @@ export type MediaRecord = {
   description: string;
   url?: string;
   featured?: boolean;
+  imageUrl?: string;
+  imageAlt?: string;
   embedUrl?: string;
   videoUrl?: string;
   posterUrl?: string;
@@ -42,6 +44,7 @@ export const mediaRecords: MediaRecord[] = [
     category: 'Television and Video Interviews',
     description: 'WPGA interviewed Dr. Yerby about how small technical problems can cascade across connected systems and why restoring service can take time.',
     url: 'https://www.wpganews.com/2026/11/18/mercer-university-cybersecurity-expert-explains-what-can-lead-system-outages/',
+    featured: true,
     videoUrl: '/media/mercer-system-outages.mp4?v=5de38fd',
     posterUrl: '/media/mercer-system-outages-poster.jpg',
     mediaType: 'Video interview',
@@ -56,6 +59,8 @@ export const mediaRecords: MediaRecord[] = [
     description: 'Mercer announced the formal receipt of the NSA Center of Academic Excellence designation in cyber defense.',
     url: 'https://den.mercer.edu/mercer-formally-receives-nsa-center-of-academic-excellence-designation/',
     featured: true,
+    imageUrl: 'https://den.mercer.edu/wp-content/uploads/2026/05/Include-175-Plenary-DesignationCeremony-2026CAEconferenceDay1_0175.JPG-1024x683.jpg',
+    imageAlt: 'Dr. Johnathan Yerby stands with Mercer leaders and NSA representatives at the CAE designation ceremony.',
     mediaType: 'Article',
     sortDate: '2026-05-29',
   },
@@ -67,7 +72,6 @@ export const mediaRecords: MediaRecord[] = [
     category: 'Program, Student, and Institutional News',
     description: 'A Mercer article encouraging students to consider a national convention as part of professional preparation.',
     url: 'https://den.mercer.edu/want-to-jumpstart-your-career-attend-a-national-convention/',
-    featured: true,
     mediaType: 'Article',
     sortDate: '2026-04-28',
   },
@@ -103,7 +107,6 @@ export const mediaRecords: MediaRecord[] = [
     category: 'Program, Student, and Institutional News',
     description: 'Mercer’s designation as a National Center of Academic Excellence in Cyber Defense was announced publicly.',
     url: 'https://den.mercer.edu/mercer-designated-a-national-center-of-academic-excellence-in-cyber-defense/',
-    featured: true,
     mediaType: 'Article',
     sortDate: '2025-03-20',
   },
@@ -115,7 +118,6 @@ export const mediaRecords: MediaRecord[] = [
     category: 'Program, Student, and Institutional News',
     description: 'A Mercer feature on common cybercrime risks and practical prevention advice.',
     url: 'https://den.mercer.edu/how-to-avoid-becoming-a-victim-of-cybercrime-according-to-mercer-experts/',
-    featured: true,
     mediaType: 'Article',
     sortDate: '2024-04-05',
   },
@@ -131,6 +133,17 @@ export const mediaRecords: MediaRecord[] = [
     sortDate: '2024-04-29',
   },
   {
+    title: 'Cybersecurity team shows hacking skills as part of offensive security competition',
+    date: 'April 20, 2023',
+    year: 2023,
+    outlet: 'The Den',
+    category: 'Program, Student, and Institutional News',
+    description: 'Mercer’s CyBears advanced to the regional round of the Collegiate Penetration Testing Competition, where the team tested its offensive security skills in a nine-hour exercise.',
+    url: 'https://den.mercer.edu/cybersecurity-team-shows-hacking-skills-as-part-of-offensive-security-competition/',
+    mediaType: 'Article',
+    sortDate: '2023-04-20',
+  },
+  {
     title: 'Federal laws needed to protect users from confusing privacy policies, research shows',
     date: 'March 7, 2023',
     year: 2023,
@@ -140,6 +153,17 @@ export const mediaRecords: MediaRecord[] = [
     url: 'https://den.mercer.edu/federal-laws-needed-to-protect-users-from-confusing-privacy-policies-research-shows/',
     mediaType: 'Article',
     sortDate: '2023-03-07',
+  },
+  {
+    title: 'Why this company thinks music videos (and cowboy hats) can teach online security',
+    date: 'September 1, 2022',
+    year: 2022,
+    outlet: 'CNN Business',
+    category: 'Research and Scholarship Coverage',
+    description: 'CNN Business explored music videos as a way to make information security training more engaging and included Dr. Yerby’s perspective on their strengths and limits.',
+    url: 'https://www.cnn.com/2022/09/01/tech/infosec-music-videos',
+    mediaType: 'Article',
+    sortDate: '2022-09-01',
   },
   {
     title: 'Georgia lawmakers push for state TikTok ban',

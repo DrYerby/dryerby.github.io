@@ -629,6 +629,21 @@ img {
   border: 0;
 }
 
+.media-entry__image {
+  margin-bottom: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.media-entry__image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
 .media-entry__meta {
   display: flex;
   flex-wrap: wrap;

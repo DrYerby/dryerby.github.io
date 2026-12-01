@@ -18,6 +18,11 @@ const ctaLabel = isVideo ? 'Watch Interview' : 'Read Coverage';
       ></iframe>
     </div>
   )}
+  {featured && record.imageUrl && (
+    <div class="media-entry__image">
+      <img src={record.imageUrl} alt={record.imageAlt ?? record.title} loading="lazy" decoding="async" />
+    </div>
+  )}
   {record.videoUrl && (
     <div class="media-entry__embed">
       <video controls preload="metadata" playsinline poster={record.posterUrl} aria-label={`Video interview: ${record.title}`}>
