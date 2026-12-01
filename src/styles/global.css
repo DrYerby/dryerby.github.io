@@ -405,6 +405,10 @@ img {
   align-items: start;
 }
 
+.about-background-grid {
+  align-items: stretch;
+}
+
 .page-shell__section {
   min-width: 0;
   width: 100%;
