@@ -6,7 +6,7 @@ const hasLink = Boolean(record.url);
 const ctaLabel = isVideo ? 'Watch Interview' : 'Read Coverage';
 ---
 
-<article class:list={['media-entry', featured && 'media-entry--featured', compact && 'media-entry--compact']}>
+<article class:list={['media-entry', featured && 'media-entry--featured', featured && record.videoUrl && 'media-entry--featured-video', compact && 'media-entry--compact']}>
   {featured && record.embedUrl && (
     <div class="media-entry__embed">
       <iframe
@@ -16,11 +16,6 @@ const ctaLabel = isVideo ? 'Watch Interview' : 'Read Coverage';
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         allowfullscreen
       ></iframe>
-    </div>
-  )}
-  {featured && record.imageUrl && (
-    <div class="media-entry__image">
-      <img src={record.imageUrl} alt={record.imageAlt ?? record.title} loading="lazy" decoding="async" />
     </div>
   )}
   {record.videoUrl && (

@@ -14,8 +14,6 @@ export type MediaRecord = {
   description: string;
   url?: string;
   featured?: boolean;
-  imageUrl?: string;
-  imageAlt?: string;
   embedUrl?: string;
   videoUrl?: string;
   posterUrl?: string;
@@ -59,8 +57,6 @@ export const mediaRecords: MediaRecord[] = [
     description: 'Mercer announced the formal receipt of the NSA Center of Academic Excellence designation in cyber defense.',
     url: 'https://den.mercer.edu/mercer-formally-receives-nsa-center-of-academic-excellence-designation/',
     featured: true,
-    imageUrl: 'https://den.mercer.edu/wp-content/uploads/2026/05/Include-175-Plenary-DesignationCeremony-2026CAEconferenceDay1_0175.JPG-1024x683.jpg',
-    imageAlt: 'Dr. Johnathan Yerby stands with Mercer leaders and NSA representatives at the CAE designation ceremony.',
     mediaType: 'Article',
     sortDate: '2026-05-29',
   },
